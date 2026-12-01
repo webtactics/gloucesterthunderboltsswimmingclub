@@ -24,7 +24,8 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/casino-sc-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/casino-sc-400x600.jpg
 
-results: https://319ad0d0-13e2-4670-a31b-0270aa9f937f.filesusr.com/ugd/8dab05_63c6e45e353f4994b1910a37d06122fd.pdf
+results: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-27/261031-2026-Casino-LC-Qualifying-Meet-results.pdf"
+
 
 club: Casino Swimming Club
 clubURL: https://www.facebook.com/casinoamateurswimmingclub/

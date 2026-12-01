@@ -23,7 +23,8 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/kempsey-sc-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/kempsey-sc-400x600.jpg
 
-results: "https://319ad0d0-13e2-4670-a31b-0270aa9f937f.filesusr.com/ugd/8dab05_10fefe958bc94529a59cbad43aaef84a.pdf"
+results: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-27/261114-SNC-Division-2-Championships-results.pdf"
+
 
 club: Kempsey Swimming Club
 clubURL: https://www.facebook.com/kempseyswimmingclub/

@@ -24,7 +24,8 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/taree-torpedoes-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/taree-torpedoes-400x600.jpg
 
-results: "https://319ad0d0-13e2-4670-a31b-0270aa9f937f.filesusr.com/ugd/8dab05_e665ec99ec23421a93e5ecd594a147ba.pdf"
+results: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-27/261106-07-Taree-Torpedoes-LC-Qualifying-Meet-results.pdf"
+
 
 club: Taree Torpedoes
 clubURL: https://www.tareetorpedoes.com/
