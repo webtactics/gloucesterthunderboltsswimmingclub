@@ -10,7 +10,7 @@ eventdate:
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-9.jpg
 
-results: /static/results/2021-22/220210-round-2-week-4-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2021-22/220210-round-2-week-4-results.pdf
 
 tags:
   - Club-Night

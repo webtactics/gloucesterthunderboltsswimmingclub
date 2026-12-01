@@ -11,7 +11,7 @@ eventdate:
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-26.jpg
 
 
-results: /static/results/2023-24/240125-summer-social-week-4-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2023-24/240125-summer-social-week-4-results.pdf
 
 tags:
   - Club-Night

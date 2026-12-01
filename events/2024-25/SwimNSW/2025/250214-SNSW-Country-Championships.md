@@ -17,7 +17,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/Swim-NSW-400x600.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/Swim-NSW-600x400.jpg
 
-results: /static/results/2024-25/250214-SNSW-Country-Championships-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/250214-SNSW-Country-Championships-results.pdf
 
 club: Swim NSW
 clubURL: https://nsw.swimming.org.au/

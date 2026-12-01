@@ -11,7 +11,7 @@ eventdate:
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-5.jpg
 
 
-results: /static/results/2023-24/231109-round-1-week-5-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2023-24/231109-round-1-week-5-results.pdf
 
 rain: true
 

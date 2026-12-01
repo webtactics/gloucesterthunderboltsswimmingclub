@@ -12,7 +12,7 @@ image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-16.jpg
 
 
 
-results: /static/results/2022-23/230309-bonus-round-week-16-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2022-23/230309-bonus-round-week-16-results.pdf
 
 tags:
   - Club-Night

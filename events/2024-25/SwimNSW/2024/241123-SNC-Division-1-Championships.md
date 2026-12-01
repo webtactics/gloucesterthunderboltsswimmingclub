@@ -21,7 +21,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-400x600.jpg
 
-results: /static/results/2024-25/241123-SNC-Division-1-Championships-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/241123-SNC-Division-1-Championships-results.pdf
 
 club: Coffs Harbour Swim Club
 clubURL: https://www.facebook.com/p/Coffs-Harbour-Swim-Club-100060444858133/

@@ -20,7 +20,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/gloucester-thunderbolts-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/gloucester-thunderbolts-400x600.jpg
 
-results: /static/results/2025-26/260214-Gloucester-Thunderbolts-Qualifying-Carnival-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2025-26/260214-Gloucester-Thunderbolts-Qualifying-Carnival-results.pdf
 
 club: Gloucester Thunderbolts Swimming Club
 clubURL: https://www.gloucesterthunderboltsswimmingclub.com.au/

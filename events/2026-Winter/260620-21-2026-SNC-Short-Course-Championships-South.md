@@ -24,7 +24,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-400x600.jpg
 
-results: /static/results/2026-Winter/260620-21-2026-SNC-Short-Course-Championships-South-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-Winter/260620-21-2026-SNC-Short-Course-Championships-South-results.pdf
 
 club: Grafton Amateur Swimming Club
 clubURL: https://www.facebook.com/100076348452790/mentions/

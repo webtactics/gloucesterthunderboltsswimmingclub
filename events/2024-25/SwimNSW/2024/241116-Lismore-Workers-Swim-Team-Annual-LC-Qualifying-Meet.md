@@ -21,7 +21,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/lismore-workers-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/lismore-workers-400x600.jpg
 
-results: /static/results/2024-25/241116-Lismore-Workers-Swim-Team-Annual-LC-Qualifying-Meet-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/241116-Lismore-Workers-Swim-Team-Annual-LC-Qualifying-Meet-results.pdf
 
 club: Lismore Workers Swim Team 
 clubURL: https://www.facebook.com/lwstswimming/

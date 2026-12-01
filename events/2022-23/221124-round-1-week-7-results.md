@@ -12,7 +12,7 @@ image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-7.jpg
 
 
 
-results: /static/results/2022-23/221124-round-1-week-7-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2022-23/221124-round-1-week-7-results.pdf
 
 tags:
   - Club-Night

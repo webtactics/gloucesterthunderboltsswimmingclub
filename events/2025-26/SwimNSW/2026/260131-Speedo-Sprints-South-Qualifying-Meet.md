@@ -20,7 +20,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/kempsey-sc-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/kempsey-sc-400x600.jpg
 
-results: /static/results/2025-26/260131-Speedo-Sprints-South-Qualifying-Meet-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2025-26/260131-Speedo-Sprints-South-Qualifying-Meet-results.pdf
 
 club: Kempsey Swimming Club
 clubURL: https://www.facebook.com/kempseyswimmingclub/

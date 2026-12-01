@@ -10,9 +10,7 @@ eventdate:
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-1-new.jpg
 
-
-
-results: /static/results/2022-23/221013-round-1-week-1-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2022-23/221013-round-1-week-1-results.pdf
 
 tags:
   - Club-Night

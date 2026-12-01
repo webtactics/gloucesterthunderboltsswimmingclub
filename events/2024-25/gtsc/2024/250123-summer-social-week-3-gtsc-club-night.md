@@ -20,7 +20,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-26.jpg
 sumimage: 
 
-results: /static/results/2024-25/250123-summer-social-week-3-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/250123-summer-social-week-3-results.pdf
 
 rain:
 

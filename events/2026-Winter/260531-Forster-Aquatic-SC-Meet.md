@@ -26,7 +26,7 @@ image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/forster-aquatic-600x400-
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/forster-aquatic-400x600-white.jpg
 
 
-results: /static/results/2026-Winter/260531-Forster-Aquatic-SC-Meet-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-Winter/260531-Forster-Aquatic-SC-Meet-results.pdf
 
 club: Forster Aquatic SC
 clubURL: https://www.facebook.com/ForsterAquaticSwimClub/

@@ -23,7 +23,7 @@ image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-19.jpg
 entrylink: https://swimcentral.swimming.org.au/events/d1476fed-1cb2-f011-bbd2-7c1e522b54b1/nominations
 
 
-results: /static/results/2025-26/260402-age-championships-week-2-overall-week-19-gtsc-club-night-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2025-26/260402-age-championships-week-2-overall-week-19-gtsc-club-night-results.pdf
 resultstitle: Results exclude Championships Events.
 
 events:

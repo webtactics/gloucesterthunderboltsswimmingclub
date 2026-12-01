@@ -19,7 +19,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-1.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-1.jpg
 
-results: /static/results/2024-25/241017-round-1-week-1-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/241017-round-1-week-1-results.pdf
 
 
 events:

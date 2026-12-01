@@ -29,7 +29,7 @@ results: "https://319ad0d0-13e2-4670-a31b-0270aa9f937f.filesusr.com/ugd/8dab05_7
 club: Grafton Services Swimming Club
 clubURL: https://www.facebook.com/groups/490691244305323/
 
-meetflyerpdf: https://319ad0d0-13e2-4670-a31b-0270aa9f937f.filesusr.com/ugd/8dab05_2b9d5681a6b843a6acbf5a96c4e9cbce.pdf
+meetflyerpdf: 261128-29-SNC-Division-1-Championships-results.pdf
 
 entrylink: https://swimcentral.swimming.org.au/events/305868fa-f1c4-f111-aaaf-00224812d2e0/detail
 

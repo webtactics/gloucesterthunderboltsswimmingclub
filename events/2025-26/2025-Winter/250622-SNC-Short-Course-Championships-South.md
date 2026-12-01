@@ -26,7 +26,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-400x600.jpg
 
-results: /static/results/2025-winter/250621-SNC-Short-Course-Championships-South-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2025-winter/250621-SNC-Short-Course-Championships-South-results.pdf
 
 club: Swimming North Coast Inc 
 clubURL: https://www.swimmingnorthcoast.com/

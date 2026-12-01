@@ -16,7 +16,7 @@ tags:
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-8.jpg
 
-results: /static/results/2024-25/241205-round-2-week-1-overall-week-8-results-update.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/241205-round-2-week-1-overall-week-8-results-update.pdf
 
 events:
   - freestyle

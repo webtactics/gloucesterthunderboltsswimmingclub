@@ -23,7 +23,7 @@ image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-17.jpg
 entrylink: https://swimcentral.swimming.org.au/events/07f2a406-1bb2-f011-bbd2-6045bde535b6/nominations
 
 
-results: /static/results/2025-26/260319-round-3-week-3-overall-week-17-gtsc-club-night-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2025-26/260319-round-3-week-3-overall-week-17-gtsc-club-night-results.pdf
 
 events:
   - freestyle

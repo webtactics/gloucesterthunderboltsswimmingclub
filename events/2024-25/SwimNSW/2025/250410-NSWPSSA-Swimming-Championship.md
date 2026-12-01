@@ -27,7 +27,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/events/nsw-gov-600x400b.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/events/nsw-gov-400x600b.jpg
 
-results: /static/results/2024-25/250410-NSWPSSA-Swimming-Championship-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/250410-NSWPSSA-Swimming-Championship-results.pdf
 
 club: 
 clubURL: 

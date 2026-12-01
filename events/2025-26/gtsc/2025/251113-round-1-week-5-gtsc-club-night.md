@@ -22,7 +22,7 @@ image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-5.jpg
 
 entrylink: https://swimcentral.swimming.org.au/events/a36ac9eb-e295-f011-b41c-7c1e5289d8d4/nominations
 
-results: /static/results/2025-26/251113-round-1-week-5-gtsc-club-night-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2025-26/251113-round-1-week-5-gtsc-club-night-results.pdf
 
 rain: 
 

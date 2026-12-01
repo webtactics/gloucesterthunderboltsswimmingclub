@@ -21,7 +21,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-30.jpg
 sumimage: 
 
-results: /static/results/2025-26/260122-summer-social-week-3-gtsc-club-night-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2025-26/260122-summer-social-week-3-gtsc-club-night-results.pdf
 
 rain:
 

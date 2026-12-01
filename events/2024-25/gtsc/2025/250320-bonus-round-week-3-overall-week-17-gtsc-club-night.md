@@ -17,7 +17,7 @@ tags:
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-17.jpg
 
-results: /static/results/2024-25/250320-bonus-round-week-3-overall-week-17-gtsc-club-night-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/250320-bonus-round-week-3-overall-week-17-gtsc-club-night-results.pdf
 
 
 events:

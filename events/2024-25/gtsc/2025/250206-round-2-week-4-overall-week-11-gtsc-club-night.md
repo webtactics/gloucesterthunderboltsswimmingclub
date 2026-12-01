@@ -24,7 +24,7 @@ eleventyExcludeFromCollections: false
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-11.jpg
 
 
-results: /static/results/2024-25/250206-round-2-week-4-overall-week-11-gtsc-club-night-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/250206-round-2-week-4-overall-week-11-gtsc-club-night-results.pdf
 
 events:
   - freestyle

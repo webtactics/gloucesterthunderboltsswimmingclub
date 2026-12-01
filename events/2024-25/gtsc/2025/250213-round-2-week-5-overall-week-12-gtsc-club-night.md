@@ -22,7 +22,7 @@ eleventyExcludeFromCollections: false
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-12.jpg
 
 
-results: /static/results/2024-25/250213-round-2-week-5-overall-week-12-gtsc-club-night-results.pdf
+results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2024-25/250213-round-2-week-5-overall-week-12-gtsc-club-night-results.pdf
 
 
 events:
