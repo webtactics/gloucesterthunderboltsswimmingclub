@@ -20,13 +20,10 @@ tags:
  
 
 
-
-
-
 image: https://ik.imagekit.io/webtactics/gtsc/img/events/hunter-pssa-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/events/hunter-pssa-400x600.jpg
 
-results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2027-27/260316-2027-Hunter-Primary-Swimming-Championships-results.pdf
+results: 
 
 club: 
 clubURL: 

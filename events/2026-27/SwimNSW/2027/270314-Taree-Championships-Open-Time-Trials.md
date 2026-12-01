@@ -27,6 +27,8 @@ meetflyerpdf: https://www.swimmingnorthcoast.com/_files/ugd/8dab05_26eabd1bd0ea4
 
 entrylink: https://swimcentral.swimming.org.au/events/e4a57813-e2c9-f011-bbd3-6045bdc483fd/detail
 
+results: 
+
 time: 9:00am - 5:00pm
 where: Manning Aquatic Leisure Centre Taree
 map: https://maps.app.goo.gl/aybGhAJ9BHA2vg1S8

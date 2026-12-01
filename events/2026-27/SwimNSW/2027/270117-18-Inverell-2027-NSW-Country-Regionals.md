@@ -19,7 +19,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/Swim-NSW-400x600.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/Swim-NSW-600x400.jpg
 
-results: https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2027-27/260117-18-Inverell-2027-NSW-Country-Regionals-results.pdf
+results: 
 
 club: Inverell Aquatic Centre
 clubURL: https://inverellaquaticcentre.com.au/
