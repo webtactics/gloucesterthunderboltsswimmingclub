@@ -11,8 +11,10 @@ eventdate:
   year: 2026
 
 tags:
-  
-
+  - Results
+  - 2026-27-Results
+  - 2026-27-Results-North-Coast
+  - 2026-27-Results-SwimNSW
   - Grafton-Services-Swimming-Club
   - Swimming-North-Coast
 
@@ -22,7 +24,7 @@ tags:
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/swimming-north-coast-400x600.jpg
 
-results: 
+results: "https://319ad0d0-13e2-4670-a31b-0270aa9f937f.filesusr.com/ugd/8dab05_7abc4f23b5914b35be85b960f74b7800.pdf"
 
 club: Grafton Services Swimming Club
 clubURL: https://www.facebook.com/groups/490691244305323/
