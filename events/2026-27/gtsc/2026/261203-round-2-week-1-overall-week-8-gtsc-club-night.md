@@ -14,14 +14,16 @@ eventdate:
 numberswims: 4  
 
 tags:
- - Homebox
+  - Results
+  - 2026-27-Results
+  - 2026-27-Results-GTSC
 
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-8.jpg
 
 entrylink: https://swimcentral.swimming.org.au/events/4a4b456a-1fb3-f111-aaac-0022489524fd/nominations
 
-results: 
+results: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-27/261203-round-2-week-1-overall-week-8-gtsc-club-night-results.pdf"
 
 rain: 
 
