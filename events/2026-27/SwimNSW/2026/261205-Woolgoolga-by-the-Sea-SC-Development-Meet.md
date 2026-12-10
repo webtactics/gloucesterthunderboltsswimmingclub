@@ -21,7 +21,7 @@ tags:
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/woolgoolga-sc-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/woolgoolga-sc-400x600.jpg
-s
+
 results: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-27/261205-Woolgoolga-by-the-Sea-SC-Development-Meet-results.pdf"
 
 club: Woolgoolga Swimming Club
