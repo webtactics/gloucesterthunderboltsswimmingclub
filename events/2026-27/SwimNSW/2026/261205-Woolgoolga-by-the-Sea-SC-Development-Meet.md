@@ -11,14 +11,18 @@ eventdate:
   year: 2026
 
 tags:
+  - Results
+  - 2026-27-Results
+  - 2026-27-Results-North-Coast
+  - 2026-27-Results-SwimNSW
   - Woolgoolga-Swimming-Club
   - Swimming-North-Coast
 
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/clubs/woolgoolga-sc-600x400.jpg
 sumimage: https://ik.imagekit.io/webtactics/gtsc/img/clubs/woolgoolga-sc-400x600.jpg
-
-results: 
+s
+results: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-27/261205-Woolgoolga-by-the-Sea-SC-Development-Meet-results.pdf"
 
 club: Woolgoolga Swimming Club
 clubURL: https://www.facebook.com/woolgoolgaswimmingclub/
