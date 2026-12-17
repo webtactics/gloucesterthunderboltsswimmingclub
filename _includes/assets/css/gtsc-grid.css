@@ -503,7 +503,7 @@ background-color: var(--primary); font-weight: bold;}
 .navbar ul.navbar-menu li.active-class  a {
     color: var(--white);
   background: var(--darkblue);
-    border-radius: 4px;
+    border-radius: 8px 0px;
 
 }
 
