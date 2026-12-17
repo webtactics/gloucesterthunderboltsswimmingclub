@@ -1,6 +1,6 @@
 <section class="grid-2-columns eventsum" >
-	{% for post in postslist %}
-<summary class="eventsummary">
+{% for post in postslist %}
+<summary class="eventsummary news">
 
 {% if post.data.clubimage %}
 <div class="bordertopsumimage">
@@ -14,15 +14,14 @@
 
 <div class="sumnewstitle">
 <h3 class="news-title"><a class="eventtitle" href="{{ post.url | url }}" title="{{ post.data.title }}" alt="{{ post.data.title }}"  >{{ post.data.title }}</a></h3>
-
 </div>
+
 <div class="postsumdate">
 <p>{{ post.data.eventdate.day }} {{ post.data.eventdate.month }}, {{ post.data.eventdate.year }}</p>
 </div>
-<h4 class="sum-title"><a  href="{{ post.url | url }}" title="{{ post.data.title }}" alt="{{ post.data.title }}"  >More Info &gt;</a></h4>
-			
+
+<h4 class="sum-title"><a  href="{{ post.url | url }}" title="{{ post.data.title }}" alt="{{ post.data.title }}"  >More Info &gt;</a></h4>	
 
 </summary>
-		
-	{% endfor %}
+{% endfor %}
 </section>
