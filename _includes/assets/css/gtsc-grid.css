@@ -3161,6 +3161,7 @@ h3.news-title a:hover {
   border-radius: 0.5rem;
   width: auto;
   aspect-ratio: 3 / 2;
+  border: 0.4rem solid var(--gold);
 }
 .postnewsimage.bodycontent img {
   border-radius: 0.5rem;
