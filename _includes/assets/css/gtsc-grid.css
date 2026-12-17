@@ -501,9 +501,9 @@ background-color: var(--primary); font-weight: bold;}
 
 
 .navbar ul.navbar-menu li.active-class  a {
-    color: var(--primarydark);
-  background: var(--white);
-    border-radius: 0px;
+    color: var(--white);
+  background: var(--primarydark);
+    border-radius: 4px;
 
 }
 
