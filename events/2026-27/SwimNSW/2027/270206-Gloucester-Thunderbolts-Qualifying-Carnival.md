@@ -25,7 +25,7 @@ results:
 club: Gloucester Thunderbolts Swimming Club
 clubURL: https://www.gloucesterthunderboltsswimmingclub.com.au/
 
-meetflyerpdf: 
+meetflyerpdf: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/events/2026-27/270206-Gloucester-Thunderbolts-Qualifying-Carnival.pdf"
 
 entrylink: https://swimcentral.swimming.org.au/events
 
