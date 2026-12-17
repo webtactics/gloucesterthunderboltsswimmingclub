@@ -3160,7 +3160,7 @@ h3.news-title a:hover {
 .postnewsimage img {
   border-radius: 0.5rem;
   width: auto;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 3 / 2;
 }
 
 .recordspostlistimg4x6 {
