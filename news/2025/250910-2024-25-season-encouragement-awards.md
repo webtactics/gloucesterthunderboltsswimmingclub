@@ -44,7 +44,7 @@ Congratulations to Maximus Burgess who won the Kim Hebblewhite 7's and Under Enc
 
 <div class="padtop3rem"></div>
 
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2025-26/250911-encouragement-awards.jpg" alt="2024-25 Season Encouragement Awards" title="2024-25 Season Encouragement Awards" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2025-26/250911-encouragement-awards.jpg" alt="2024-25 Season Encouragement Awards" title="2024-25 Season Encouragement Awards" width="100%" height="auto" class="postlistimg"></div>
 <div class="padtop3rem"></div>
 <div class="eightypercentborder1rem"></div>
 

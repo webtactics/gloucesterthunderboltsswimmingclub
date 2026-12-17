@@ -40,7 +40,7 @@ Thanks to Sue for your patience, dedication and support of all our swimmers.
 
 <div class="padtop3rem"></div>
 
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2025-26/250911-coaches-award.jpg" alt="2024-25 Season Coaches Award" title="2024-25 Season Coaches Award" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2025-26/250911-coaches-award.jpg" alt="2024-25 Season Coaches Award" title="2024-25 Season Coaches Award" width="100%" height="auto" class="postlistimg"></div>
 <div class="padtop3rem"></div>
 <div class="eightypercentborder1rem"></div>
 

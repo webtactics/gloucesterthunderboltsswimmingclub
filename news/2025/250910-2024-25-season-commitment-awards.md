@@ -45,7 +45,7 @@ These awards are voted on by the GTSC committee.
 
 <div class="padtop3rem"></div>
 
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2025-26/250910-commitment-awards.jpg" alt="2024-25 Season Commitment Awards" title="2024-25 Season Commitment Awards" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2025-26/250910-commitment-awards.jpg" alt="2024-25 Season Commitment Awards" title="2024-25 Season Commitment Awards" width="100%" height="auto" class="postlistimg"></div>
 <div class="padtop3rem"></div>
 <div class="eightypercentborder1rem"></div>
 

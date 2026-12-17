@@ -43,13 +43,13 @@ An up to date, well, as close we have, complete list of GTSC, Swimming North Coa
 
 <br/><br/>
 
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-maddie.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-maddie.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
 <div class="eightypercentborder1rem"></div>
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-kaitlin.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-kaitlin.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
 <div class="eightypercentborder1rem"></div>
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-ryan.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-ryan.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
 <div class="eightypercentborder1rem"></div>
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-sebastian.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250219-gtsc-records-sebastian.jpg" alt="oucester Thunderbolts Records Breakers" title="oucester Thunderbolts Records Breakers" width="100%" height="auto" class="postlistimg"></div>
 <div class="eightypercentborder1rem"></div>
 
 

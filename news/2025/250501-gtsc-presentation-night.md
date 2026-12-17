@@ -48,7 +48,7 @@ All positions will be declared open so it will be a great opportunity for anyone
 
 <br/><br/>
 
-<div class="postnewsimage"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250501-presentation-night.jpg" alt="Gloucester Thunderbolts SC 2025 Presentation Night" title="Gloucester Thunderbolts SC 2025 Presentation Night" width="100%" height="auto" class="postlistimg"></div>
+<div class="postnewsimage.bodycontent"><img src="https://ik.imagekit.io/webtactics/gtsc/img/news/2024-25/250501-presentation-night.jpg" alt="Gloucester Thunderbolts SC 2025 Presentation Night" title="Gloucester Thunderbolts SC 2025 Presentation Night" width="100%" height="auto" class="postlistimg"></div>
 <div class="eightypercentborder1rem"></div>
 
 
