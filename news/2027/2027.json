@@ -1,0 +1,10 @@
+{
+    "layout": "layouts/post-news.njk",
+    "permalink": "news/2027-News/{{ title | slug }}/index.html",
+    "author": "Anonymous",
+    "tags": [
+     "2027-Year",
+      "2027-News"
+    ]
+  }
+  
