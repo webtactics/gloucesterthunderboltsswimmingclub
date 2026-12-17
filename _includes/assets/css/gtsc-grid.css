@@ -2617,7 +2617,7 @@ h3.sum-title.results a {
   background-color: var(--accentgolddarker);
 }
 
-
+.grid-auto-fill-4 .news h3.sum-title a, .grid-auto-fill-4 .news h3.sum-title a:hover {min-height: 6rem;}
 
 
 
