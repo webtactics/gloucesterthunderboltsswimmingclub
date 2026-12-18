@@ -14,7 +14,9 @@ eventdate:
 numberswims: 4
 
 tags:
- - Homebox
+  - Results
+  - 2026-27-Results
+  - 2026-27-Results-GTSC
 
 
 image: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-10.jpg
@@ -22,7 +24,7 @@ sumimage: https://ik.imagekit.io/webtactics/gtsc/img/results/results-summary-10.
 
 entrylink: https://swimcentral.swimming.org.au/events/d3592a3b-20b3-f111-aaac-6045bdc277b6/nominations
 
-results: 
+results: "https://www.gloucesterthunderboltsswimmingclub.com.au/static/results/2026-27/261217-round-2-week-3-overall-week-10-gtsc-club-night-results.pdf"
 
 rain: 
 
